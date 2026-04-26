@@ -1,0 +1,36 @@
+[project]
+name = "bilibili-rag-backend"
+version = "0.1.0"
+description = "New backend service for the bilibili-rag project."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.8.0",
+    "pydantic-settings>=2.4.0",
+    "sqlalchemy>=2.0.0",
+    "aiosqlite>=0.20.0",
+    "httpx>=0.27.0",
+    "loguru>=0.7.0",
+    "python-dotenv>=1.0.0",
+    "openai>=1.40.0",
+    "chromadb>=0.5.0",
+    "qrcode[pil]>=7.4.0",
+    "dashscope>=1.20.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.6.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
